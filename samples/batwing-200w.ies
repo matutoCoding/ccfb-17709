@@ -1,0 +1,10 @@
+IESNA:LM-63-1995
+[TEST] Generated synthetic photometric file
+[MANUFAC] PlantFactory Lab
+[LUMCAT] batwing-200w
+[LUMINAIRE] Synthetic LED grow light
+TILT=NONE
+1 30000.0 1 19 1 1 1 0.05 1.2 0.03 1 1 200
+0 5 10 15 20 25 30 35 40 45 50 55 60 65 70 75 80 85 90
+0
+0.66 0.73 0.82 0.92 1.01 1.08 1.10 1.06 0.97 0.84 0.69 0.55 0.42 0.31 0.23 0.16 0.10 0.05 0.00

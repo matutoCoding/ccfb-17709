@@ -1,0 +1,61 @@
+{
+  "id": "ws_demo_8tier",
+  "name": "八层叶菜车间（样例）",
+  "roomW": 10.4,
+  "roomD": 12,
+  "roomH": 4.2,
+  "wallReflectivity": 0.35,
+  "filmReflectivity": 0.82,
+  "ceilingReflectivity": 0.7,
+  "racks": [
+    {
+      "id": "rack-a",
+      "name": "A排",
+      "x": -3.6,
+      "z": 0,
+      "width": 1.6,
+      "depth": 10,
+      "tiers": 8,
+      "tierPitch": 0.45,
+      "baseHeight": 0.25,
+      "film": true
+    },
+    {
+      "id": "rack-b",
+      "name": "B排",
+      "x": -1.2,
+      "z": 0,
+      "width": 1.6,
+      "depth": 10,
+      "tiers": 8,
+      "tierPitch": 0.45,
+      "baseHeight": 0.25,
+      "film": true
+    },
+    {
+      "id": "rack-c",
+      "name": "C排",
+      "x": 1.2,
+      "z": 0,
+      "width": 1.6,
+      "depth": 10,
+      "tiers": 8,
+      "tierPitch": 0.45,
+      "baseHeight": 0.25,
+      "film": true
+    },
+    {
+      "id": "rack-d",
+      "name": "D排",
+      "x": 3.6,
+      "z": 0,
+      "width": 1.6,
+      "depth": 10,
+      "tiers": 8,
+      "tierPitch": 0.45,
+      "baseHeight": 0.25,
+      "film": true
+    }
+  ],
+  "updatedAt": 0
+}

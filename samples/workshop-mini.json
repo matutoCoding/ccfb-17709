@@ -1,0 +1,25 @@
+{
+  "id": "ws_mini_validation",
+  "name": "单架验证车间",
+  "roomW": 3,
+  "roomD": 3,
+  "roomH": 2.6,
+  "wallReflectivity": 0,
+  "filmReflectivity": 0,
+  "ceilingReflectivity": 0,
+  "racks": [
+    {
+      "id": "rack-1",
+      "name": "单架",
+      "x": 0,
+      "z": 0,
+      "width": 1.2,
+      "depth": 1.2,
+      "tiers": 1,
+      "tierPitch": 0.5,
+      "baseHeight": 0.8,
+      "film": false
+    }
+  ],
+  "updatedAt": 0
+}

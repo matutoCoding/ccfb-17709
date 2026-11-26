@@ -16,3 +16,11 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+dist/
+scripts/.test-build.mjs
+scripts/.bench.mjs
+scripts/.smoke.mjs
+scripts/.dbg.mjs
+scripts/.dbg2.mjs
+scripts/.t.mjs
+scripts/.b.mjs

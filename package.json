@@ -1,0 +1,25 @@
+{
+  "name": "plant-factory-lighting",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "gen-samples": "node scripts/gen-samples.mjs",
+    "test:physics": "esbuild scripts/test-physics.mts --bundle --platform=node --format=esm --outfile=scripts/.test-build.mjs && node scripts/.test-build.mjs",
+    "bench": "esbuild scripts/bench.mts --bundle --platform=node --format=esm --outfile=scripts/.bench.mjs && node scripts/.bench.mjs",
+    "test:smoke": "esbuild scripts/smoke.mts --bundle --platform=node --format=esm --outfile=scripts/.smoke.mjs --external:vite --external:jsdom && node scripts/.smoke.mjs"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.169.0",
+    "@webgpu/types": "^0.1.48",
+    "jsdom": "^29.1.1",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.8"
+  }
+}
